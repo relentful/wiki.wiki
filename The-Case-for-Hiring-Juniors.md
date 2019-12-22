@@ -1,0 +1,1 @@
+* Charity Majors Tweet Thread [Arguments for Hiring Junior Engineers](https://twitter.com/mipsytipsy/status/1191608839080005632)
