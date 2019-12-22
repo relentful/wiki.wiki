@@ -1,0 +1,1 @@
+* [Supporting entry-level engineers](https://medium.com/@adriennedomingus/supporting-entry-level-engineers-bbbd90e7425f) by Adrienne Dominugs
