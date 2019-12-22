@@ -1,1 +1,2 @@
 * [Supporting entry-level engineers](https://medium.com/@adriennedomingus/supporting-entry-level-engineers-bbbd90e7425f) by Adrienne Dominugs
+* [Zero to SRE](https://www.youtube.com/watch?v=JEVssm9VqtA&feature=emb_logo)
